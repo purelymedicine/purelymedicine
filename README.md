@@ -22,8 +22,7 @@
 
 ╰✦﹒Not everyone has to own up to your expectations. Some of you guys really need it spoon-fed to you so you can understand.
 
-╰✦﹒Read carrd for more info, it's linked.
-
+╰✦﹒Read linked for more info.
 
 
  ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎ ‎‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎  ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎  ‎  ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎ ‎‎ ‎ ‎ <img width="1000" height="100" alt="divider" src="https://github.com/user-attachments/assets/4be35092-a687-4316-b045-144fa3f4138b" />
