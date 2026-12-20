@@ -3,27 +3,25 @@
 
  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎ <img width="1000" height="100" alt="divider" src="https://github.com/user-attachments/assets/f415c094-42e7-4f61-b9f3-6dc8bcc2b3a0" />
 
-
-
-
-╰✦﹒ Feel free to interact ! I'm nice and approachable, i won't bite
-
-╰✦﹒ C(uddle) + H(ide) are always encouraged unless my name states otherwise !
-
-╰✦﹒Don't copy / take insp off my skins unless given permission, thank you !
-
-╰✦﹒My first language isn't English, please be patient w/ me.
-
- ╰✦﹒**Don't come up to me just because me and my friend are dressed up as / talking about a ship you don't like, i have no time for you**‎.
+ ‎‎ ‎‎ ‎ ‎‎ 
  
- ╰✦﹒Don't roleplay with me unless you're my friend it makes me awkward + uncomfortable.
+‎ ‎‎  ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎  ‎‎ ‎𓎐　　 ֺ   𓈒　　᧙﹙υׁׅddℓᧉׅ﹚+ ꫝ﹙𝒾dᧉׅ﹚ᧉׅncour⍺geȡ .‎ ‎‎ ‎‎
 
-╰✦﹒ And remember, **everyone has their own likes and dislikes, their own preferences**.
+‎‎ ‎‎ ‎‎ ‎‎  ‎‎ ‎‎ ‎‎ ‎‎  ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎❏　　𓈒   ֺ 　　ꬼo 𝗰⵿ᩘpy / 𔖳𝝸๋nsp ຟ/o թermຣ .‎ ‎‎ ‎‎ ‎ ‎‎ ‎
 
-╰✦﹒Not everyone has to own up to your expectations. Some of you guys really need it spoon-fed to you so you can understand.
+‎‎ ‎‎  ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎  ‎‎ ‎𓎐　　 ֺ   𓈒　　𐒄y ⨍irsȶ ໃanguage เsn'ȶ 𐒢nglis𐒅 .‎ ‎‎ ‎
 
-╰✦﹒Read linked for more info.
+‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎ ‎‎  ‎❏　　𓈒   ֺ 　　ꬼo ᥅oໃeplayຣ ປnໃess ⨍riendຣ .‎ ‎‎ ‎
 
+ ‎‎  ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎  ‎‎ ‎𓎐　　 ֺ   𓈒　　ı̊n𝕥 tວ ᧁet to 𐓦nວw ຕe .
+ 
+  ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎ ‎‎  ‎❏　　𓈒   ֺ 　　เ ใo𐐷𝑒 ใo𐐷𝑒 ใo𐐷𝑒 Gວh⍺‌ִׁ‌n & Dວr⍺‌ִׁ‌ꫀׁׅܻmon !! ‎‎ ♥︎♥︎♥︎
+  
+   ‎‎  ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎  ‎‎ ‎𓎐　　 ֺ   𓈒　　-16 & 25+ 𝕥hiꬼ ı̊ce (Ꭾrefer⍺bly dກı̊ .)‎ ‎‎ 
+   
+  ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎ ‎‎  ‎❏　　𓈒   ֺ 　　Ꭾrobably wı̊ll ꬼot  𝕥alk / ı̊n𝕥 ⍺sidꮛ ⨍rom ᧙ + ꫝ 𝓊nlesຣ ᥳᩛou 𝒹o .
+  
+   ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎‎ ‎𓎐　　 ֺ 𓈒　　VERY VERY ໃikꫀׁׅܻly ⍺fk / 𐐫ff𝕥⍺b ! Whiຣpe᥅ 2 ı̊ntꫀׁׅܻrac𝕥 !‎
 
  ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎ ‎‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎  ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎  ‎  ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎ ‎‎ ‎ ‎ <img width="1000" height="100" alt="divider" src="https://github.com/user-attachments/assets/4be35092-a687-4316-b045-144fa3f4138b" />
 
